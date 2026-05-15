@@ -1,0 +1,22 @@
+<svg width="480" height="72" viewBox="0 0 480 72" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tide" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6b7280">
+        <animate attributeName="stop-color" values="#6b7280;#9ca3af;#6b7280" dur="4s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#9ca3af">
+        <animate attributeName="stop-color" values="#9ca3af;#d1d5db;#9ca3af" dur="4s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#6b7280">
+        <animate attributeName="stop-color" values="#6b7280;#9ca3af;#6b7280" dur="4s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+  </defs>
+  <text x="240" y="36" text-anchor="middle" font-family="Georgia, 'Noto Serif SC', serif" font-size="22" fill="url(#tide)" letter-spacing="6">
+    Afloatia · 汐游自在
+  </text>
+  <text x="240" y="58" text-anchor="middle" font-family="Georgia, 'Noto Serif SC', serif" font-size="13" fill="#9ca3af" letter-spacing="2" opacity="0">
+    在数字海洋中漂流的手艺人工坊
+    <animate attributeName="opacity" values="0;0.8;0" dur="6s" repeatCount="indefinite"/>
+  </text>
+</svg>
